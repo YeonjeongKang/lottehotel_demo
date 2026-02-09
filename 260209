@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>롯데호텔앤리조트 바이브코딩 AX 교육</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        lotte: {
+                            gold: '#C5A059',
+                            darkGold: '#A68648',
+                            navy: '#1A1C20',
+                            gray: '#2D2F36',
+                            lightGray: '#F8F9FA'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans KR', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #C5A059 0%, #E8D2A6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, rgba(197, 160, 89, 0.15), transparent),
+                        radial-gradient(circle at bottom left, rgba(26, 28, 32, 1), transparent);
+            background-color: #0F1012;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1A1C20;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-lotte-navy text-white font-sans antialiased">
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden hero-gradient px-6">
+        <div class="absolute inset-0 opacity-20" style="background-image: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');"></div>
+        
+        <div class="max-w-6xl w-full z-10">
+            <div class="space-y-6 animate-fade-in-up">
+                <div class="inline-block px-4 py-1 border border-lotte-gold rounded-full text-lotte-gold text-sm font-semibold tracking-widest uppercase">
+                    AX Transformation Strategy 2025
+                </div>
+                <h1 class="text-5xl md:text-8xl font-display font-extrabold leading-tight">
+                    Beyond <span class="text-gradient">Hospitality</span><br>
+                    With AI Vibe Coding
+                </h1>
+                <p class="text-lg md:text-2xl text-gray-400 max-w-3xl font-light leading-relaxed">
+                    롯데호텔앤리조트의 미래 경쟁력을 완성하는 AX(AI Transformation) 이니셔티브.<br>
+                    기술을 넘어 가치를 창출하는 디지털 리더로의 도약.
+                </p>
+                <div class="pt-8 flex flex-wrap gap-4">
+                    <a href="#curriculum" class="px-8 py-4 bg-lotte-gold text-white font-bold rounded-lg hover:bg-lotte-darkGold transition-all transform hover:scale-105 shadow-xl">
+                        커리큘럼 보기
+                    </a>
+                    <a href="#why" class="px-8 py-4 border border-white/20 hover:bg-white/10 text-white font-bold rounded-lg transition-all">
+                        도입 배경
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-lotte-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7-7-7m14-8l-7 7-7-7"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Why AX Education -->
+    <section id="why" class="py-24 bg-lotte-navy px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-16 text-center">
+                <h2 class="text-lotte-gold text-sm font-bold tracking-[0.2em] mb-2">EDUCATION RATIONALE</h2>
+                <h3 class="text-4xl font-bold">호텔 산업에서 AX 교육이 필요한 이유</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Reason 1 -->
+                <div class="glass-card p-10 rounded-3xl hover:border-lotte-gold/50 transition-colors group">
+                    <div class="w-12 h-12 bg-lotte-gold/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-lotte-gold/20 transition-all">
+                        <svg class="w-6 h-6 text-lotte-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04remL3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622V5.674l-.382-.032z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">AX 이니셔티브 성공적 내재화</h4>
+                    <p class="text-gray-400 leading-relaxed font-light">
+                        직원들이 AI 및 디지털 솔루션의 작동 원리를 이해하고 데이터를 기반으로 사고함으로써, 도입된 시스템의 활용도를 극대화하고 잠재된 가치를 이끌어냅니다.
+                    </p>
+                </div>
+
+                <!-- Reason 2 -->
+                <div class="glass-card p-10 rounded-3xl hover:border-lotte-gold/50 transition-colors group">
+                    <div class="w-12 h-12 bg-lotte-gold/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-lotte-gold/20 transition-all">
+                        <svg class="w-6 h-6 text-lotte-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">데이터 기반 의사결정 문화</h4>
+                    <p class="text-gray-400 leading-relaxed font-light">
+                        CDP와 통합 DB 시스템의 방대한 데이터를 현장과 스탭 모두가 이해하고 분석하여, 보다 객관적이고 전략적인 의사결정이 가능한 환경을 구축합니다.
+                    </p>
+                </div>
+
+                <!-- Reason 3 -->
+                <div class="glass-card p-10 rounded-3xl hover:border-lotte-gold/50 transition-colors group">
+                    <div class="w-12 h-12 bg-lotte-gold/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-lotte-gold/20 transition-all">
+                        <svg class="w-6 h-6 text-lotte-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">운영 효율성 및 경험 혁신</h4>
+                    <p class="text-gray-400 leading-relaxed font-light">
+                        프로세스 자동화 아이디어를 도출하고 AI 서비스의 개선점을 찾아내는 등 능동적 참여를 통해 고객 만족도 향상과 운영 프로세스 간소화를 주도합니다.
+                    </p>
+                </div>
+
+                <!-- Reason 4 -->
+                <div class="glass-card p-10 rounded-3xl hover:border-lotte-gold/50 transition-colors group">
+                    <div class="w-12 h-12 bg-lotte-gold/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-lotte-gold/20 transition-all">
+                        <svg class="w-6 h-6 text-lotte-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">미래 기술 대응 및 경쟁력 강화</h4>
+                    <p class="text-gray-400 leading-relaxed font-light">
+                        로봇 기술 및 SaaS 전환과 같은 미래 프로젝트에 대한 이해도를 높여, 글로벌 시장에서 지속적인 디지털 리더십을 유지할 기반을 마련합니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Section -->
+    <section id="curriculum" class="py-24 bg-lotte-gray/30 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
+                <div>
+                    <h2 class="text-lotte-gold text-sm font-bold tracking-[0.2em] mb-2">CURRICULUM</h2>
+                    <h3 class="text-4xl font-bold">맞춤형 교육 프로그램</h3>
+                </div>
+                <div class="flex gap-4 p-1 bg-white/5 rounded-xl border border-white/10">
+                    <button onclick="switchTab('front')" id="btn-front" class="px-6 py-2 rounded-lg bg-lotte-gold text-white font-semibold transition-all">현장 직군</button>
+                    <button onclick="switchTab('staff')" id="btn-staff" class="px-6 py-2 rounded-lg text-gray-400 hover:text-white transition-all font-semibold">스탭 직군</button>
+                </div>
+            </div>
+
+            <!-- Front Content -->
+            <div id="content-front" class="space-y-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Module 1 -->
+                    <div class="bg-lotte-navy p-8 rounded-3xl border border-white/5 relative overflow-hidden">
+                        <span class="absolute top-0 right-0 p-4 font-display text-4xl font-black text-white/5">01</span>
+                        <div class="text-lotte-gold font-bold mb-2">모듈 1 (4시간)</div>
+                        <h4 class="text-xl font-bold mb-6">디지털 서비스 이해와 활용</h4>
+                        <ul class="space-y-4 text-gray-400 font-light text-sm">
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>모바일 체크인, 스마트 키, GiGA Genie 활용 전략</li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>AI 기반 개인 맞춤 서비스 개념 및 데이터 가치</li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>시스템 오류 식별 및 현장 대응 보고 프로세스</li>
+                        </ul>
+                    </div>
+                    <!-- Module 2 -->
+                    <div class="bg-lotte-navy p-8 rounded-3xl border border-white/5 relative overflow-hidden">
+                        <span class="absolute top-0 right-0 p-4 font-display text-4xl font-black text-white/5">02</span>
+                        <div class="text-lotte-gold font-bold mb-2">모듈 2 (4시간)</div>
+                        <h4 class="text-xl font-bold mb-6">데이터 기초 및 아이디어 발굴</h4>
+                        <ul class="space-y-4 text-gray-400 font-light text-sm">
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>VOC 데이터 가치 이해: 정확한 입력의 중요성</li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>피드백 분류 및 패턴 읽기 (바이브코딩 논리)</li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>데이터 기반 서비스 만족도 향상 워크숍</li>
+                        </ul>
+                    </div>
+                    <!-- Module 3 -->
+                    <div class="bg-lotte-navy p-8 rounded-3xl border border-white/5 relative overflow-hidden">
+                        <span class="absolute top-0 right-0 p-4 font-display text-4xl font-black text-white/5">03</span>
+                        <div class="text-lotte-gold font-bold mb-2">모듈 3 (4시간)</div>
+                        <h4 class="text-xl font-bold mb-6">현장 업무 효율 디지털 도구</h4>
+                        <ul class="space-y-4 text-gray-400 font-light text-sm">
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>Power Platform 소개: 반복 업무 자동화</li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>현장 보고서 디지털화 및 체크리스트 자동화 구상</li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>'로봇과의 협업' 이해: 인간 중심 업무 집중</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Staff Content (Hidden by default) -->
+            <div id="content-staff" class="hidden space-y-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Module 1 -->
+                    <div class="bg-lotte-navy p-8 rounded-3xl border border-white/5 relative overflow-hidden">
+                        <span class="absolute top-0 right-0 p-4 font-display text-4xl font-black text-white/5">01</span>
+                        <div class="text-lotte-gold font-bold mb-2">모듈 1 (8시간)</div>
+                        <h4 class="text-xl font-bold mb-6">AX 전략 및 데이터 비즈니스 심화</h4>
+                        <ul class="space-y-4 text-gray-400 font-light text-sm">
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>AX 로드맵 및 Digital Asset Light 전략 분석</li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>CDP 및 통합 DB 시스템 구조와 데이터 추출 실습</li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>생성형 AI 학습 원리 및 SaaS 전환 영향 분석</li>
+                        </ul>
+                    </div>
+                    <!-- Module 2 -->
+                    <div class="bg-lotte-navy p-8 rounded-3xl border border-white/5 relative overflow-hidden">
+                        <span class="absolute top-0 right-0 p-4 font-display text-4xl font-black text-white/5">02</span>
+                        <div class="text-lotte-gold font-bold mb-2">모듈 2 (12시간)</div>
+                        <h4 class="text-xl font-bold mb-6">데이터 분석 및 인사이트 도출</h4>
+                        <ul class="space-y-4 text-gray-400 font-light text-sm">
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>(핵심) Python/Low-code 기반 데이터 전처리 및 시각화</li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>CDP 데이터 활용 고객 세분화 및 맞춤형 추천 실습</li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>A/B 테스트 설계 및 마케팅 운영 효율성 검증</li>
+                        </ul>
+                    </div>
+                    <!-- Module 3 -->
+                    <div class="bg-lotte-navy p-8 rounded-3xl border border-white/5 relative overflow-hidden">
+                        <span class="absolute top-0 right-0 p-4 font-display text-4xl font-black text-white/5">03</span>
+                        <div class="text-lotte-gold font-bold mb-2">모듈 3 (12시간)</div>
+                        <h4 class="text-xl font-bold mb-6">디지털 솔루션 기획 및 실무</h4>
+                        <ul class="space-y-4 text-gray-400 font-light text-sm">
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>복잡한 업무 프로세스 자동화 워크플로우 설계</li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>SaaS 시스템 연동을 위한 API 및 데이터 흐름 이해</li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 bg-lotte-gold rounded-full mt-1.5 shrink-0"></span>휴머노이드 로봇 기반 신규 서비스 모델 기획 제안</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expected Effects: Bento Grid -->
+    <section class="py-24 bg-lotte-navy px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-16 text-center">
+                <h2 class="text-lotte-gold text-sm font-bold tracking-[0.2em] mb-2">EXPECTED OUTCOMES</h2>
+                <h3 class="text-4xl font-bold">교육 기대 효과</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[240px]">
+                <!-- Item 1: Wide -->
+                <div class="md:col-span-8 glass-card rounded-3xl p-10 flex flex-col justify-end relative overflow-hidden group">
+                    <div class="absolute top-10 right-10 opacity-10 group-hover:scale-110 transition-transform duration-500">
+                        <svg class="w-32 h-32" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    </div>
+                    <div class="z-10">
+                        <h4 class="text-2xl font-bold mb-4 text-lotte-gold">고객 경험 혁신 및 차별화</h4>
+                        <p class="text-gray-300 font-light leading-relaxed max-w-xl">
+                            AI 기반 맞춤형 서비스 고도화로 응답 속도와 정확성을 향상시키며, 휴머노이드 로봇 협업을 통해 롯데호텔만의 미래형 서비스를 선도합니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Item 2: Tall -->
+                <div class="md:col-span-4 md:row-span-2 glass-card rounded-3xl p-10 flex flex-col justify-between border-l-lotte-gold/30">
+                    <div class="space-y-6">
+                        <h4 class="text-2xl font-bold text-lotte-gold">미래 경쟁력 확보</h4>
+                        <p class="text-gray-300 font-light leading-relaxed">
+                            단순 사용자를 넘어 디지털 전환의 주체로 성장합니다. 로봇산업 핵심기술 연계로 지속 가능한 성장의 핵심 동력을 확보합니다.
+                        </p>
+                    </div>
+                    <div class="bg-lotte-gold/10 p-6 rounded-2xl border border-lotte-gold/20">
+                        <div class="text-3xl font-display font-black text-lotte-gold">Global</div>
+                        <div class="text-xs uppercase tracking-widest text-gray-500">Leadership Standard</div>
+                    </div>
+                </div>
+
+                <!-- Item 3: Wide -->
+                <div class="md:col-span-8 glass-card rounded-3xl p-10 flex flex-col justify-end bg-gradient-to-br from-lotte-gold/10 to-transparent">
+                    <h4 class="text-2xl font-bold mb-4 text-lotte-gold">운영 효율성 및 생산성 극대화</h4>
+                    <p class="text-gray-300 font-light leading-relaxed">
+                        비효율적 프로세스를 식별하고 자동화 도구를 활용하여 업무 생산성을 비약적으로 향상시킵니다. 데이터 기반 문화 정착으로 모든 비즈니스 영역의 정확성이 증대됩니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-24 bg-lotte-gold text-white px-6">
+        <div class="max-w-4xl mx-auto text-center space-y-8">
+            <h2 class="text-4xl md:text-5xl font-bold leading-tight">롯데호텔앤리조트의 AX 미래,<br>지금 바이브코딩과 함께 시작하십시오.</h2>
+            <div class="flex justify-center gap-6">
+                <button class="bg-lotte-navy text-white px-10 py-4 rounded-full font-bold shadow-2xl hover:bg-lotte-gray transition-all">교육 문의하기</button>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function switchTab(type) {
+            const btnFront = document.getElementById('btn-front');
+            const btnStaff = document.getElementById('btn-staff');
+            const contentFront = document.getElementById('content-front');
+            const contentStaff = document.getElementById('content-staff');
+
+            if (type === 'front') {
+                btnFront.classList.add('bg-lotte-gold', 'text-white');
+                btnFront.classList.remove('text-gray-400');
+                btnStaff.classList.remove('bg-lotte-gold', 'text-white');
+                btnStaff.classList.add('text-gray-400');
+                contentFront.classList.remove('hidden');
+                contentStaff.classList.add('hidden');
+            } else {
+                btnStaff.classList.add('bg-lotte-gold', 'text-white');
+                btnStaff.classList.remove('text-gray-400');
+                btnFront.classList.remove('bg-lotte-gold', 'text-white');
+                btnFront.classList.add('text-gray-400');
+                contentStaff.classList.remove('hidden');
+                contentFront.classList.add('hidden');
+            }
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in-up');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.glass-card, #curriculum .grid > div').forEach(el => {
+            el.style.opacity = '0';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
